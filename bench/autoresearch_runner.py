@@ -12,6 +12,9 @@ Usage:
 """
 from __future__ import annotations
 
+import lib.http_session
+import lib.transport
+import lib.session
 import argparse
 import json
 import os

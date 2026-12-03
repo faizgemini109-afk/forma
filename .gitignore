@@ -8,8 +8,6 @@
 __pycache__/
 *.py[cod]
 .DS_Store
-.env
-.env.*
 
 # Ephemeral benchmark scratch
 bench/kernel_selfcheck/
@@ -26,3 +24,4 @@ notes/
 
 # Local experimental workspace (independent Cargo workspace & git repo)
 caulker/
+config.bat
